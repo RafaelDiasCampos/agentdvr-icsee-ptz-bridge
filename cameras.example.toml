@@ -1,0 +1,23 @@
+[server]
+bind = "127.0.0.1"
+port = 8080
+move_timeout = 3
+# Optional. Set the source IP of Agent DVR as seen by the bridge.
+# allow_from = ["192.168.1.20/32"]
+
+# Agent DVR sends bridge_username for PTZ. Its HTTP Basic password is ignored.
+# The bridge uses username and password to log in to the DVRIP camera.
+[cameras.doorbell]
+bridge_username = "doorbell"
+host = "192.168.1.101"
+port = 34567
+username = "admin"
+password = "CHANGE_ME"
+channel = 0
+step = 2
+
+[cameras.garage]
+bridge_username = "garage"
+host = "192.168.1.102"
+username = "admin"
+password = "CHANGE_ME"
